@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Multi Help Trust</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/navbar.css">
+<link rel="stylesheet" href="/hero.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/src/footer.css">
+</head>
+
+
+<body class="bg-gray-50 font-['Manrope']">
+
+    <!-- Gradient Text Style -->
+    <style>
+        .gradient-text {
+            background: linear-gradient(90deg, #090cc9, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+
+    <!-- Navbar -->
+    <nav class="navbar-glass shadow-lg sticky top-0 z-50 border-b border-gray-200/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 lg:h-24">
+                <!-- Logo Section -->
+                 <a href="/index.html">
+                               <a href="/index.html">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 group cursor-pointer">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 bg-gradient-to-br from-indigo-500 to-indigo-700 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-105">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6 lg:w-7 lg:h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                            <div class="flex flex-col">
+                                <h1 class="text-lg sm:text-xl lg:text-3xl font-bold gradient-text leading-tight">Multi-Help Trust</h1>
+                                <p class="text-xs sm:text-sm lg:text-base text-indigo-600 font-medium tagline-mobile">Hands that Work, Hands that Pray</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </a>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:block">
+                    <div class="ml-10 flex items-center space-x-1 xl:space-x-2">
+                        <a class='nav-link text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-4 py-3 text-sm xl:text-base font-medium transition-all duration-200 rounded-lg' href='/index.html'>Home</a>
+                        <a class='nav-link text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-4 py-3 text-sm xl:text-base font-medium transition-all duration-200 rounded-lg' href='/pages/about-us.html'>About Us</a>
+                        <a class='nav-link text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-4 py-3 text-sm xl:text-base font-medium transition-all duration-200 rounded-lg' href='/pages/programs-and-impact.html'>Programs & Impact</a>
+                        <a class='nav-link text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-4 py-3 text-sm xl:text-base font-medium transition-all duration-200 rounded-lg' href='/pages/lifestyle-clinic.html'>Our Lifestyle Clinic</a>
+               
+                        <a class='nav-link text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-4 py-3 text-sm xl:text-base font-medium transition-all duration-200 rounded-lg' href='/pages/contact-us.html'>Contact Us</a>
+                        <a class='bg-gradient-to-r from-indigo-600 to-indigo-700 text-white px-6 py-3 rounded-xl text-sm xl:text-base font-semibold hover:from-indigo-700 hover:to-indigo-800 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 ml-4' href='/pages/get-involved.html' target='_blank'>Get Involved</a>
+                    </div>
+                </div>
+
+                <!-- Tablet Navigation -->
+                <div class="hidden md:block lg:hidden">
+                    <div class="ml-6 flex items-center space-x-1">
+                        <a class='text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-3 py-2 text-sm font-medium transition-all duration-200 rounded-lg' href='/index.html'>Home</a>
+                        <a class='text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-3 py-2 text-sm font-medium transition-all duration-200 rounded-lg' href='/pages/about-us.html'>About</a>
+                        <a class='text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-3 py-2 text-sm font-medium transition-all duration-200 rounded-lg' href='/pages/programs-and-impact.html'>Programs</a>
+                        <a class='text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 px-3 py-2 text-sm font-medium transition-all duration-200 rounded-lg' href='/pages/contact-us.html'>Contact</a>
+                        <a class='bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-indigo-700 transition-all duration-200 shadow-md hover:shadow-lg' href='/pages/get-involved.html' target='_blank'>Get Involved</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-indigo-600 focus:outline-none focus:text-indigo-600 p-2 rounded-lg hover:bg-indigo-50 transition-all duration-200" aria-label="Toggle navigation menu">
+                        <svg id="menu-open" class="h-6 w-6 transform transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg id="menu-close" class="h-6 w-6 transform transition-transform duration-200 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200/30">
+            <div class="px-4 pt-4 pb-6 space-y-3 navbar-glass">
+                <a class='mobile-link flex items-center px-4 py-3 text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-xl transition-all duration-200' href='/'>
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                    </svg>
+                    Home
+                </a>
+                <a class='mobile-link flex items-center px-4 py-3 text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-xl transition-all duration-200' href='/pages/about-us.html'>
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                    About Us
+                </a>
+                <a class='mobile-link flex items-center px-4 py-3 text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-xl transition-all duration-200' href='/pages/programs-and-impact.html'>
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                    </svg>
+                    Programs & Impact
+                </a>
+                <a class='mobile-link flex items-center px-4 py-3 text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-xl transition-all duration-200' href='/pages/lifestyle-clinic.html'>
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                    </svg>
+                    Our Lifestyle Clinic </a>
+              
+                <a class='mobile-link flex items-center px-4 py-3 text-base font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-xl transition-all duration-200' href='/pages/contact-us.html'>
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                    Contact Us
+                </a>
+                <a class='mobile-link flex items-center justify-center px-6 py-4 text-base font-semibold text-white bg-gradient-to-r from-indigo-600 to-indigo-700 rounded-xl hover:from-indigo-700 hover:to-indigo-800 transition-all duration-200 shadow-lg hover:shadow-xl mt-4' href='/pages/get-involved.html' target='_blank'>
+                    <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                    </svg>
+                    Get Involved
+                </a>
+            </div>
+        </div>
+    </nav>
+    <script src="/navbar.js"></script>
+
+        <!-- Funding & Support Section -->
+    <section class="py-20 bg-gradient-to-br from-green-50 via-blue-50 to-orange-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Join Our Mission</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Your support directly transforms lives and builds stronger communities. Every contribution creates lasting impact.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6">Multiple Ways to Make a Difference</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Direct Donations</h4>
+                                <p class="text-gray-600">Financial contributions that directly fund our programs and operations.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Volunteer Your Time</h4>
+                                <p class="text-gray-600">Share your skills and expertise to strengthen our community programs.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Strategic Partnerships</h4>
+                                <p class="text-gray-600">Create long-lasting alliances for sustainable community development.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Fundraising Campaigns</h4>
+                                <p class="text-gray-600">Organize events and initiatives to raise awareness and funds for our cause.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-2xl">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Banking Details</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- USD Account -->
+                        <div class="bg-green-50 p-6 rounded-xl border-l-4 border-green-500">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">USD Account</h4>
+                            <div class="text-sm text-gray-700 space-y-1">
+                                <p><strong>Bank:</strong> Stanbic Bank</p>
+                                <p><strong>Account:</strong> 9140009504000</p>
+                                <p><strong>Branch:</strong> Samora Machel</p>
+                                <p><strong>Account Type:</strong> Nostrol Account</p>
+                            </div>
+                        </div>
+                        
+                        <!-- ZIG Account -->
+                        <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-500">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Zimbabwean ZiG Account</h4>
+                            <div class="text-sm text-gray-700 space-y-1">
+                                <p><strong>Bank:</strong> Stanbic Bank</p>
+                                <p><strong>Account:</strong> 9140009503942</p>
+                                <p><strong>Branch:</strong> Samora Machel</p>
+                            </div>
+                        </div>
+                        
+                           <!-- Ecocash Account -->
+                        <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-teal-500">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Ecocash Account</h4>
+                            <div class="text-sm text-gray-700 space-y-1">
+                                <p><strong>Account:</strong> 0789499755</p>
+
+                            </div>
+                        </div>
+
+                        <!-- Physical Donations -->
+                        <div class="bg-orange-50 p-6 rounded-xl border-l-4 border-orange-500">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Physical Donations</h4>
+                            <div class="text-sm text-gray-700">
+                                <p><strong>Food Parcels & Donations:</strong></p>
+                                <p>• Letombo SDA Church</p>
+                                <p>• MHT Home: 111 Mutare Rd, Msasa, Harare, Zimbabwe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!-- Footer -->
+   <footer class="bg-indigo-950  relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div class="absolute inset-0 bg-gradient-to-r from-teal-900/20 via-transparent to-teal-800/20"></div>
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <!-- Main Footer Content -->
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 mb-12">
+                <!-- Organization Info -->
+                <div class="lg:col-span-2">
+                    <div class="floating-card p-6 rounded-2xl mb-6">
+                        <h3 class="text-3xl font-bold mb-4 text-white">Multi-Help Trust</h3>
+                        <p class="text-gray-100 mb-6 leading-relaxed">
+                            Transforming lives through comprehensive care, education, and empowerment programs for disadvantaged children and families across Zimbabwe.
+                        </p>
+                        <div class="flex items-center space-x-2 mb-4">
+                            <div class="w-3 h-3 bg-teal-400 rounded-full pulse-glow"></div>
+                            <p class="text-md text-teal-200">Registered NGO • MAR319/2010</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-6">
+                    <h4 class="font-bold text-white text-lg flex items-center">
+                        <div class="w-2 h-2 bg-teal-400 rounded-full mr-3"></div>
+                        Quick Links
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/about-us.html'>Who We Are</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/programs-and-impact.html'>Our Programs</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/our-children'>Our Children</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/get-involved.html'>Get Involved</a></li>
+                    </ul>
+                </div>
+
+                <!-- Programs -->
+                <div class="space-y-6">
+                    <h4 class="font-bold text-white text-lg flex items-center">
+                        <div class="w-2 h-2 bg-teal-400 rounded-full mr-3"></div>
+                        Programs
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/programs-and-impact.html'>Education & Care</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/programs-and-impact.html'>Healthcare</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/programs-and-impact.html'>Skills Training</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/programs-and-impact.html'>Family Home</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get Involved -->
+                <div class="space-y-6">
+                    <h4 class="font-bold text-white text-lg flex items-center">
+                        <div class="w-2 h-2 bg-teal-400 rounded-full mr-3"></div>
+                        Get Involved
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/get-involved.html'>Donate</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/get-involved.html'>Volunteer</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/get-involved.html'>Partner with Us</a></li>
+                        <li><a class='text-teal-100 hover:text-teal-300 transition-all duration-300 hover:pl-2' href='/pages/contact-us.html'>Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="floating-card p-8 rounded-2xl mb-12">
+                <h4 class="font-bold text-white text-xl mb-6 flex items-center">
+                    <svg class="w-6 h-6 text-teal-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    Contact Information
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-teal-400/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6 text-teal-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            </svg>
+                        </div>
+                        <p class="text-teal-100 text-sm">111 Mutare Road<br>AMBY, Harare<br>Zimbabwe</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-teal-400/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6 text-teal-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                        </div>
+                        <p class="text-teal-100 text-sm">Mobile<br>+263 774 808 393</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-teal-400/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6 text-teal-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <p class="text-teal-100 text-sm">Email<br>info@multi-helptrust.org</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-teal-400/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6 text-teal-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                        </div>
+                        <p class="text-teal-100 text-sm">Landline: +263 242 447566<br>RSA: +27 81 334 6622</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="flex flex-col lg:flex-row items-center justify-between pt-8 border-t border-teal-400/20">
+                <div class="flex flex-col lg:flex-row items-center space-y-4 lg:space-y-0 lg:space-x-8">
+                    <p class="text-teal-100 flex items-center">
+                        <span class="mr-2">©</span> 2025 Multi-Help Trust. All rights reserved.
+                    </p>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-red-400 text-xl">❤️</span>
+                        <span class="text-teal-200">Built with love for the children we serve</span>
+                    </div>
+                </div>
+                
+                <div class="mt-4 lg:mt-0">
+                    <p class="text-teal-300 text-sm flex items-center">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                        Website designed & developed by 
+                        <a href="https://www.claudius-mainja.com" target="_blank" class="font-semibold text-gray-200 ml-1 hover:underline">
+                            Claudius Mainja
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
